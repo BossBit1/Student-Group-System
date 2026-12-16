@@ -1,0 +1,17 @@
+:root{color-scheme:light;--bg:#fff;--tx:#14181f;--bd:#737e8c;--pn:#f4f5f7;--ac:#2f353d;--er:#a3160d}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14181f;--tx:#f2f4f7;--bd:#8994a3;--pn:#1d232c;--ac:#e6e9ee;--er:#ff9d95}
+body{margin:0;background:var(--bg);color:var(--tx);font:18px/1.55 system-ui,Arial,sans-serif}
+main{max-width:900px;margin:0 auto;padding:24px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px}.topbar h1{margin:0}
+input{display:block;width:100%;padding:10px;margin:4px 0 14px;font:inherit;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+button{background:var(--ac);color:var(--bg);border:0;padding:12px 20px;font:inherit;font-weight:600;cursor:pointer}
+.panel{border:1px solid var(--bd);padding:16px 20px;margin:16px 0}.err{color:var(--er)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--bd)}th{background:var(--pn)}
+:focus-visible{outline:3px solid var(--tx);outline-offset:2px}
+select{display:block;width:100%;padding:10px;margin:4px 0 14px;font:inherit;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.tw{overflow-x:auto}.tabs button.on{outline:3px solid var(--tx);outline-offset:2px}
+button:hover{filter:brightness(1.15)}button:disabled{opacity:.65;cursor:not-allowed}input[type="checkbox"],input[type="radio"]{accent-color:#2457a7}::selection{background:#2457a7;color:#fff}
+button.sec{background:none;color:var(--tx);border:1px solid var(--bd);padding:6px 12px}
+label.inline{display:flex;gap:8px;align-items:center;margin:6px 0}label.inline input{width:auto;margin:0}.ok{color:var(--tx);border:1px solid var(--bd);background:var(--pn);padding:10px 14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--bd);padding:6px 0}
+textarea{display:block;width:100%;min-height:90px;padding:10px;margin:4px 0 14px;font:inherit;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+fieldset{border:1px solid var(--bd);margin:0 0 14px;padding:8px 14px}legend{font-weight:600;padding:0 6px}
